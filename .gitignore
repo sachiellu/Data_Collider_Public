@@ -1,0 +1,12 @@
+@"
+[Oo]bj/
+[Bb]in/
+.vs/
+.user
+*.sln.docstates
+*.xlsx
+*.xls
+*.csv
+*.json
+!Final_DNA_Library.json
+"@ | Set-Content -Path .gitignore -Encoding Ascii
