@@ -1,11 +1,13 @@
 # Data Relay Layer (Public)
 
-### Reclaiming Data Sovereignty via Physical Semantic Mapping
+### Stabilizing heterogeneous data before it enters core systems
+
+**在資料進入核心系統之前，穩定處理異構資料。**
 
 A pre-import processing engine designed to handle unstable and heterogeneous Excel / CSV data formats **before** data enters core systems (e.g. ERP). This repository publishes the **public protocol layer**: contracts, shared models, and the technical specification—**not** the full private inference kernel.
 
-[Status]()
-[License](./LICENSE)
+[![Status](https://img.shields.io/badge/Status-MVP--protocol-orange)]()
+[![License](https://img.shields.io/badge/License-Proprietary-red)](./LICENSE)
 
 ## Key features
 
@@ -64,4 +66,4 @@ A pre-import processing engine designed to handle unstable and heterogeneous Exc
 
 ---
 
-Architecture · DataRelay · DotNet · SystemDesign · DataSovereignty
+Architecture · DataRelay · DotNet · SystemDesign · Pre-import

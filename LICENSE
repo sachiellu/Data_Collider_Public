@@ -11,4 +11,9 @@ sublicense, sell, or create derivative works for commercial purposes, or for
 machine learning / AI model training, except with explicit written
 permission from the copyright holder.
 
+You may not reverse engineer, decompile, or attempt to extract inference logic,
+heuristic patterns, or schema-fingerprinting procedures from the materials
+for use in a separate product or dataset, except to the extent such
+restrictions are unenforceable under applicable law.
+
 For licensing inquiries, please contact the copyright holder.
