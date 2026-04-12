@@ -2,18 +2,17 @@ Data Relay Layer Protocol — Proprietary License
 
 Copyright © 2026 呂紹瑜 (Shao-Yu Lu). All rights reserved.
 
-The materials in this repository (including but not limited to source code,
-documentation, and specifications) are made available for viewing only
-unless otherwise agreed in writing.
+The materials in this repository (including but not limited to source code, 
+documentation, and specifications) are made available for viewing and 
+evaluation purposes only unless otherwise agreed in writing.
 
-No license is granted to use, copy, modify, merge, publish, distribute,
-sublicense, sell, or create derivative works for commercial purposes, or for
-machine learning / AI model training, except with explicit written
+No license is granted to use, copy, modify, merge, publish, distribute, 
+sublicense, sell, or create derivative works for commercial purposes, or for 
+machine learning / AI model training, except with explicit written 
 permission from the copyright holder.
 
-You may not reverse engineer, decompile, or attempt to extract inference logic,
-heuristic patterns, or schema-fingerprinting procedures from the materials
-for use in a separate product or dataset, except to the extent such
-restrictions are unenforceable under applicable law.
+You may not reverse engineer, decompile, or attempt to extract inference logic, 
+heuristic patterns, or schema-fingerprinting procedures from the materials 
+for use in a separate product or dataset.
 
 For licensing inquiries, please contact the copyright holder.
