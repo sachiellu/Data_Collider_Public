@@ -49,6 +49,14 @@ Data Relay Layer 是一個資料導入前處理引擎，設計用於處理格式
 - **Human-in-the-loop (人工校準)**
   信心分值低於閾值時引導人工確認，並將結果回寫為可重用的規則與指紋關聯。
 
+## 核心優勢：在地化與物理確定性 (Privacy & Determinism)
+
+與主流的機率型 AI (LLM) 解決方案不同，本系統採用 **「物理算術推斷」**：
+
+*   **Zero-Cloud Dependency**: 核心轉譯馬達完全在地端執行，100% 確保企業原始資料（如報價、供應商機密）不離開內網。
+*   **Zero-LLM Overhead**: 不依賴大型語言模型，無 API 訂閱成本，從根本消除模型幻覺 (Hallucination) 導致的數據錯誤。
+*   **Extreme Performance**: 透過 C# 進行二進制流與算術碰撞運算，識別速度較雲端 AI 方案具備數量級的領先。
+
 ---
 
 ## 倉庫範圍 (Scope)
