@@ -5,7 +5,9 @@
 
 Data Relay Layer 是一個資料導入前處理引擎，設計用於處理格式不穩定、語意隨機變動的外部異構資料（如 Excel 或 CSV）。本專案定位於資料進入 ERP 或核心系統之前的緩衝轉譯層，將混亂的原始數據收斂為「中立的中間粒子表示」。
 
-本倉庫發布的是公開協議層（Public Protocol Layer），包含核心開發契約、共享模型與技術規格書，不包含私有的推斷核心馬達。
+> 本專案以 工程優先(engineering-first approach) 為設計原則，所有規格皆以可實作性（implementability）為約束，而非純概念模型。部分模組仍處於 prototype / research-validation 階段，核心資料結構與處理流程優先完成定義。
+
+> 本倉庫發布的是公開協議層（Public Protocol Layer），包含核心開發契約、共享模型與技術規格書，不包含私有的推斷核心馬達。
 
 [![Status](https://img.shields.io/badge/Status-MVP--protocol-orange)]()
 [![License](https://img.shields.io/badge/License-Proprietary-red)](./LICENSE)
@@ -28,7 +30,7 @@ Data Relay Layer 是一個資料導入前處理引擎，設計用於處理格式
 
 | 傳統做法 | 本專案方向 |
 |----------|------------|
-| 每次格式變動即需重寫代碼或 Mapping，依賴人工複製貼上 | 建立與標籤字面低耦合的轉譯協議，透過物理規律與指紋識別尋求數據的確定性 |
+| 每次格式變動即需重寫代碼或 Mapping，依賴人工複製貼上 | 建立與標籤字面低耦合的轉譯協議，透過物理規律與指紋識別用於提升資料對齊的一致性與可解釋性 |
 | 難以解釋推論邏輯，出錯後除錯成本高 | 提供可追溯的推論證據（Confidence Score），並透過人工補位（HITL）持續優化 |
 
 ---
@@ -57,6 +59,8 @@ Data Relay Layer 是一個資料導入前處理引擎，設計用於處理格式
 *   **Zero-LLM Overhead**: 不依賴大型語言模型，無 API 訂閱成本，從根本消除模型幻覺 (Hallucination) 導致的數據錯誤。
 *   **Extreme Performance**: 透過 C# 進行二進制流與算術碰撞運算，識別速度較雲端 AI 方案具備數量級的領先。
 
+*   **註:此約束為設計假設（design assumption），並非絕對保證，實際效能取決於資料規模與執行環境。
+*   **Tip:These constraints are design assumptions rather than absolute guarantees, and are subject to workload and environment limitations.
 ---
 
 ## 倉庫範圍 (Scope)
